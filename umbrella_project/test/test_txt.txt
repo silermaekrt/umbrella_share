@@ -1,0 +1,15 @@
+# 1. 安装测试依赖
+pip install pytest pytest-django pytest-cov
+
+# 2. 进入项目目录
+cd umbrella_project
+
+# 3. 运行所有测试
+pytest
+
+# 4. 运行指定模块测试
+pytest test/user/test_user.py
+pytest test/umbrella/test_umbrella.py
+
+# 5. 运行并生成覆盖率报告
+pytest --cov=test --cov-report=html
