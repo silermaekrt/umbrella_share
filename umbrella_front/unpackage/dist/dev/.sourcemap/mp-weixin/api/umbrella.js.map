@@ -1,0 +1,1 @@
+{"version":3,"file":"umbrella.js","sources":["api/umbrella.js"],"sourcesContent":["import { get, post } from '@/utils/request'\n\nexport const scanUmbrella = (code) => {\n  return get('/umbrellas/scan', { code })\n}\n\n"],"names":["get"],"mappings":";;AAEY,MAAC,eAAe,CAAC,SAAS;AACpC,SAAOA,kBAAI,mBAAmB,EAAE,MAAM;AACxC;;"}
