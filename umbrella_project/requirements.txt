@@ -1,0 +1,63 @@
+# ==================== 核心框架 ====================
+# Django Web框架（稳定版本，支持到2026年4月）
+Django==4.2.10
+# DRF接口框架（对接前后端接口）
+djangorestframework==3.14.0
+
+# ==================== 数据库相关 ====================
+# PyMySQL（Windows替代mysqlclient，连接MySQL）
+# 1.1.0版本修复了多个安全漏洞，与Django 4.2完美兼容
+PyMySQL==1.1.0
+
+# ==================== 认证授权 ====================
+# PyJWT（微信小程序JWT认证）
+# 使用>=2.0.0以支持最新的JWT标准
+PyJWT>=2.0.0
+
+# ==================== REST API增强 ====================
+# django-cors-headers（跨域中间件，支持小程序和前端分离部署）
+django-cors-headers>=4.3.0
+# drf-yasg（自动生成Swagger/OpenAPI文档）
+drf-yasg>=1.21.7
+# django-filter（DRF过滤支持）
+django-filter>=23.5
+# django-extensions（扩展Django功能，如shell_plus命令）
+django-extensions>=4.1
+
+# ==================== 工具类 ====================
+# django-cron（定时任务，处理超7天未还订单自动关闭）
+django-cron>=0.6.0
+# python-dotenv（读取.env环境变量，避免硬编码配置）
+python-dotenv>=1.0.0
+# requests（HTTP请求，微信API调用）
+requests>=2.31.0
+# pytz（时区支持，中国时区专用）
+pytz>=2024.1
+# qrcode（二维码生成，雨伞二维码打印）
+qrcode>=7.4.2
+# Pillow（图片处理，生成二维码图片）
+Pillow>=10.0.0
+
+# ==================== 阿里云 OSS（可选） ====================
+# 阿里云对象存储 SDK，用于存储头像和报修图片
+# 如果不需要 OSS，保持注释状态即可（将使用本地存储）
+# 安装命令：pip install oss2
+oss2>=2.18.0
+
+# ==================== 邮件服务（可选） ====================
+# Django邮件发送支持（重置密码等场景）
+# django[argon2]>=4.2.10  # Django内置支持的密码哈希
+
+# ==================== 测试依赖 ====================
+# pytest测试框架
+pytest>=7.0.0
+# pytest Django支持
+pytest-django>=4.5.0
+# 代码覆盖率
+pytest-cov>=4.0.0
+
+# ==================== 开发工具（可选） ====================
+# IPython（交互式调试）
+# ipython>=8.0.0
+# django-debug-toolbar（开发环境调试工具）
+# django-debug-toolbar>=4.2.0
