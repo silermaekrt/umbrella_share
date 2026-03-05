@@ -6943,9 +6943,9 @@ function isConsoleWritable() {
   return isWritable;
 }
 function initRuntimeSocketService() {
-  const hosts = "192.168.26.1,192.168.210.1,192.168.0.102,127.0.0.1";
+  const hosts = "192.168.26.1,192.168.210.1,192.168.0.101,127.0.0.1";
   const port = "8090";
-  const id = "mp-weixin_SMg970";
+  const id = "mp-weixin_Ckx9v8";
   const lazy = typeof swan !== "undefined";
   let restoreError = lazy ? () => {
   } : initOnError();
